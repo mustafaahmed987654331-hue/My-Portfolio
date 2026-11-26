@@ -723,6 +723,7 @@ footer {
         height: auto;
         margin: 0;
         font-size: 23px;
+        animation: fadeIn 0.8s ease 0s both;
     }
 
     .abt-head2 {
@@ -736,7 +737,8 @@ footer {
         line-height: 1.2;
         margin: 0;
         overflow-wrap: anywhere;
-    }
+        animation: slideUp 1s ease 0.2s both;
+}
 
     .head3 {
         width: 100%;
@@ -752,8 +754,8 @@ footer {
         font-size: clamp(27px, 7vw, 37px);
         line-height: 1.2;
         margin: 0;
-    }
-
+        animation: slideUp 1s ease 0.4s both;
+}
     .abt-para {
         width: 100%;
         padding: 15px 18px;
@@ -761,6 +763,7 @@ footer {
         line-height: 1.8;
         letter-spacing: 0;
         word-spacing: 0;
+       animation: fadeIn 1.2s ease 0.7s both;
     }
 
     .abt-para br {
@@ -771,6 +774,7 @@ footer {
         width: 120px;
         height: 40px;
         margin-top: 12px;
+       animation: slideUp 1s ease 1s both;
     }
 
     /* ABOUT BOXES - HORIZONTAL SCROLL */
