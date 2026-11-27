@@ -552,10 +552,10 @@ footer {
     font-size: 13px;
 }
 /* =====================================
-   MOBILE RESPONSIVE: 376px TO 576px
+   MOBILE RESPONSIVE: 320px TO 576px
 ===================================== */
 
-@media (min-width: 376px) and (max-width: 576px) {
+@media (min-width: 320px) and (max-width: 576px) {
 
     /* GLOBAL FIX */
 
